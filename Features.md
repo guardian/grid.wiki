@@ -19,15 +19,16 @@ Any items that have been archived.
 Time is relevant to the current time. i.e. "24 hours ago" at `8 May 1940 7:28AM` would show all images from `7 May 1940 7:28AM`.
 
 ## Crop
-
+_:eyes: Coming soon :eyes:_
 
 ## Archive
 
 
 ## Upload
-
+_:eyes: Coming soon :eyes:_
 
 ## Label
-
+_:eyes: Coming soon :eyes:_
 
 ## Mark as seen
+_:eyes: Coming soon :eyes:_
