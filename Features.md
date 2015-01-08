@@ -1,5 +1,9 @@
 ## Search
 
+![Search](https://media.gutools.co.uk/search)
+
+![search the grid](https://cloud.githubusercontent.com/assets/31692/5659964/3f4acdf0-9712-11e4-8c09-b966b542f1f7.png)
+
 ### Query
 The search query will match on all metadata fields. You can also use it to match labels by using the exact label name e.g. ["EW: Eagle Nebula"](https://media.gutools.co.uk/search?query=EW:%20Eagle%20Nebula). Only label searches are case sensitive.
 
@@ -29,4 +33,3 @@ Time is relevant to the current time. i.e. "24 hours ago" at `8 May 1940 7:28AM`
 
 
 ## Mark as seen
-
