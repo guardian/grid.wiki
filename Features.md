@@ -13,7 +13,7 @@ This filter is on by default as images with the __FREE__ will incur no extra cha
 Anything you've uploaded.
 
 * __Archived:__
-Any items that have been archived.
+Any items that have been [archived](https://github.com/guardian/media-service/wiki/Features#archive).
 
 ### Date
 Time is relevant to the current time. i.e. "24 hours ago" at `8 May 1940 7:28AM` would show all images from `7 May 1940 7:28AM`.
