@@ -1,6 +1,4 @@
-## Search
-
-![Search](https://media.gutools.co.uk/search)
+## [Search](https://media.gutools.co.uk/search)
 
 ![search the grid](https://cloud.githubusercontent.com/assets/31692/5659977/8657ac04-9712-11e4-82e3-57b444c88ad6.png)
 
