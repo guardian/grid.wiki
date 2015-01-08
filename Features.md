@@ -22,7 +22,11 @@ Time is relevant to the current time. i.e. "24 hours ago" at `8 May 1940 7:28AM`
 _Coming soon…_
 
 ## Archive
+![archive](https://cloud.githubusercontent.com/assets/31692/5660157/c985f72c-9714-11e4-86d4-09f2cf466a1c.gif)
 
+As images that are ingested are removed after reaching a three week lifespan, you might want a way of saving an image from being purged. This is how you do that. Any archived image will have an infinite lifespan. If unarchived it will be removed when or if it's older than 3 weeks.
+
+This can be useful for images that seem good but have no apparent or immediate use, but you might want to use in the future.
 
 ## Upload
 _Coming soon…_
