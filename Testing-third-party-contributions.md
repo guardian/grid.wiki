@@ -6,4 +6,6 @@ git fetch origin pull/${PR}/merge:pr${PR}
 git push origin pr${PR}:pr${PR}
 ```
 
-This will create a new remote ref for the PR in question. It won't automatically update so you'll need to repeat this if the PR is updated.
+This creates a new branch as if the PR changes had beeen merged into master and pushes it back up with a new name that will be picked up by CI and CD. 
+
+*Note:* It won't automatically update so you'll need to repeat this if the PR is updated.
